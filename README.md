@@ -1,5 +1,5 @@
 ## 作者： https://www.youtube.com/@PAI_CN
-
+## https://www.youtube.com/watch?v=rQe_acfAtjQ&t=31s
 # Next Pro 代理客户端
 
 > Next Pro 内置 Mihomo 内核，支持 Windows、macOS、Linux 和 Android。填入 CFNext 面板地址和管理密码后，即可同步节点、测试延时并连接。使用「自动选择」时，客户端会选用延时最低的可用节点。
